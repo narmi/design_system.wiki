@@ -1,5 +1,5 @@
 # Roadmap
-Plans for future development that are not yet in active development.
+Upcoming _Narmi Design System_ changes that are not yet in active development.
 
 
 ## Documentation
