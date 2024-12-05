@@ -13,5 +13,3 @@ Upcoming _Narmi Design System_ changes that are not yet in active development.
 
 ## 🔧 Build
 - [ ] Use Vite for Storybook _and_ production builds
-- [ ] Make the distribution tree-shakable
-
