@@ -8,8 +8,8 @@ Upcoming _Narmi Design System_ changes that are not yet in active development.
 - [ ] Generate helper style rulesets for React Native from `style-dictionary`
 
 ## 📖 Documentation
-- [ ] Upgrade Storybook to v8
-- [ ] Switch from PropTypes to TS Interfaces
+- [x] Upgrade Storybook to v8
+- [x] Switch from PropTypes to TS Interfaces
 
 ## 🔧 Build
 - [ ] Use Vite for Storybook _and_ production builds
