@@ -8,8 +8,9 @@ Upcoming _Narmi Design System_ changes that are not yet in active development.
 
 
 ## 📖 Documentation
-- [x] Upgrade Storybook to v8
-- [x] Switch from PropTypes to TS Interfaces
+
 
 ## 🔧 Build
 - [ ] Use Vite for Storybook _and_ production builds
+- [ ] Create example consumers that may be used in automated PR checks
+
