@@ -5,7 +5,7 @@ Upcoming _Narmi Design System_ changes that are not yet in active development.
 - [ ] Flatten `TextInput` into a single, fully managed input (see also: [temporary fix](https://github.com/narmi/design_system/pull/1254))
 
 ## 💡 Features
-- [ ] Generate helper style rulesets for React Native from `style-dictionary`
+
 
 ## 📖 Documentation
 - [x] Upgrade Storybook to v8
